@@ -1,0 +1,51 @@
+name: OpenTodo Read
+description:
+  "A self-hosted reader: everything you follow, down to five articles a day, and
+  a memory of what you keep."
+instructions:
+  Open the domain of the service. The first visit asks for a code to make your
+  account; it is OTR_SETUP_CODE in the service's Environment tab. If you change
+  the domain, set OTR_PUBLIC_URL to the new https address. Your data lives in
+  the "data" volume, mounted at /data.
+changeLog:
+  - date: 2026-12-22
+    description: First Release
+links:
+  - label: Website
+    url: https://read.open-todo.app/
+  - label: Documentation
+    url: https://github.com/OpenTodoApp/OpenTodoRead/blob/main/docs/install.md#easypanel
+  - label: Github
+    url: https://github.com/OpenTodoApp/OpenTodoRead
+contributors:
+  - name: Raffaele Pizzari
+    url: https://github.com/pixari
+schema:
+  type: object
+  required:
+    - appServiceName
+    - appServiceImage
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: opentodo-read
+    appServiceImage:
+      type: string
+      title: App Service Image
+      default: ghcr.io/opentodoapp/opentodoread:0.3.0
+benefits:
+  - title: Five a Day
+    description: Rules you can read pick a few articles, and the rest waits.
+  - title: A Memory
+    description:
+      What you keep stays, with highlights and notes, searched by meaning.
+features:
+  - title: Many Sources
+    description: Feeds, sites, newsletters and podcasts, with OPML in and out.
+  - title: For Agents Too
+    description: A REST API, an MCP server and a command line.
+tags:
+  - RSS
+  - Reader
+  - Self-Hosted
